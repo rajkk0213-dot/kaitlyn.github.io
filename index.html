@@ -25,7 +25,12 @@
     <header>
         <nav class="container">
             <a href="#home" class="nav-logo hover-glow">KH ✨</a>
-            <ul>
+            <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul id="navMenu" class="nav-menu">
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#journey" class="nav-link">Journey</a></li>
                 <li><a href="#favorites" class="nav-link">Favorites</a></li>
@@ -33,6 +38,7 @@
             </ul>
         </nav>
     </header>
+    <div id="navOverlay" class="nav-overlay" aria-hidden="true"></div>
 
     <main>
         <section id="home" class="hero">
@@ -576,6 +582,43 @@
             });
 
             console.log('✨ Made with love for Kaitlyn ✨');
+
+            // ============ 16. MOBILE NAV TOGGLE ============
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+            const navOverlay = document.getElementById('navOverlay');
+
+            function closeNav() {
+                if (navMenu) navMenu.classList.remove('open');
+                if (navOverlay) navOverlay.classList.remove('open');
+                if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            }
+
+            function openNav() {
+                if (navMenu) navMenu.classList.add('open');
+                if (navOverlay) navOverlay.classList.add('open');
+                if (navToggle) navToggle.setAttribute('aria-expanded', 'true');
+                document.body.style.overflow = 'hidden';
+            }
+
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    if (navMenu.classList.contains('open')) closeNav(); else openNav();
+                });
+            }
+
+            if (navOverlay) {
+                navOverlay.addEventListener('click', closeNav);
+            }
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navMenu && navMenu.classList.contains('open')) closeNav();
+            });
+
+            document.querySelectorAll('#navMenu a').forEach(a => a.addEventListener('click', () => {
+                closeNav();
+            }));
         });
     </script>
 </body>

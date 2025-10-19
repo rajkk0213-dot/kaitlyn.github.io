@@ -39,6 +39,19 @@ body {
     overflow-x: hidden;
 }
 
+/* Make all images responsive */
+img, picture, video, svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Ensure the canvas covers the screen cleanly on mobile */
+#particleCanvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
 /* ============ INTERACTIVE ELEMENTS ============ */
 
 /* Particle Canvas */
@@ -340,6 +353,79 @@ nav ul {
     gap: 35px;
     margin: 0;
     padding: 0;
+}
+
+/* Mobile nav toggle button */
+.nav-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    z-index: 1202;
+}
+.nav-toggle .bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--accent-purple);
+    margin: 3px 0;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Nav menu (mobile) - off-canvas */
+.nav-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1200;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.nav-overlay.open {
+    display: block;
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    .nav-menu {
+        position: fixed;
+        top: 72px;
+        right: 0;
+        width: 320px;
+        height: calc(100% - 72px);
+        background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(243,235,255,0.95));
+        transform: translateX(100%);
+        transition: transform 0.35s ease;
+        box-shadow: -10px 20px 40px rgba(0,0,0,0.12);
+        flex-direction: column;
+        padding-top: 20px;
+        z-index: 1201;
+        gap: 0;
+    }
+    .nav-menu.open {
+        transform: translateX(0);
+    }
+    .nav-menu li {
+        display: block;
+        margin: 0;
+        padding: 16px 22px;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .nav-menu li:last-child { border-bottom: none; }
+    .nav-menu a { display: block; color: var(--text-primary); font-size: 1.05rem; font-weight: 600; }
+    nav ul { display: none; } /* hide default desktop list to use nav-menu layout */
 }
 
 nav ul li a {
