@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaitlyn Headlee ✨</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <!-- Floating particles canvas -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Cursor trail -->
+    <div id="cursorTrail"></div>
+    
+    <header>
+        <nav class="container">
+            <a href="#home" class="nav-logo hover-glow">KH ✨</a>
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+                <li><a href="#favorites" class="nav-link">Favorites</a></li>
+                <li><a href="#family" class="nav-link">Family</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-inner container">
+                <div class="profile-container">
+                    <img src="kailyn_photo.png" alt="Kaitlyn Headlee" class="hero-profile-pic">
+                    <div class="sparkle sparkle-1">✨</div>
+                    <div class="sparkle sparkle-2">💜</div>
+                    <div class="sparkle sparkle-3">🌸</div>
+                </div>
+                <h1 class="hero-heading" id="nameHeading">Kaitlyn Headlee</h1>
+                <p class="hero-subheading typing-text" id="typingText"></p>
+                <div class="birthday-note" id="birthdayNote">
+                    🎂 <span id="countdownText">Birthday: October 20</span> 🎉
+                </div>
+                <button class="magic-button" id="magicBtn">✨ Click for Magic ✨</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container reveal">
+                <h2 class="section-title">About Me 💫</h2>
+                <div class="about-content">
+                    <p class="intro-text">
+                        Hi there! I'm Kaitlyn, a passionate student studying Biology and Criminal Forensics at Drury University. 
+                        I love science, solving mysteries, and making every day a little brighter! Currently working as an Assistant Manager 
+                        at Crumbl, where I bring sweetness to everyone's day (literally! 🍪).
+                    </p>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <span class="emoji">🏠</span>
+                            <h3>Hometown</h3>
+                            <p>Springfield, Missouri</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="emoji">🎓</span>
+                            <h3>Education</h3>
+                            <p>Drury University (Since 2022)</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="emoji">💼</span>
+                            <h3>Current Role</h3>
+                            <p>Assistant Manager at Crumbl</p>
+                        </div>
+                        <div class="info-card">
+                            <span class="emoji">💜</span>
+                            <h3>Relationship</h3>
+                            <p>In love with Raj Kushwaha</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="journey">
+            <div class="container reveal">
+                <h2 class="section-title">My Journey 🌟</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>🏫 Willard High School</h3>
+                            <p>Where it all began! Graduated with dreams and determination.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>🎨 JOANN Fabric and Craft Stores</h3>
+                            <p>Discovered my love for creativity and helping others bring their ideas to life.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>🔬 Drury University (2022)</h3>
+                            <p>Started my journey in Biology and Criminal Forensics - combining my love for science and solving puzzles!</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>🍪 Crumbl - Assistant Manager</h3>
+                            <p>Leading a sweet team and making people smile, one cookie at a time!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="favorites" class="favorites">
+            <div class="container reveal">
+                <h2 class="section-title">Things I Love 💕</h2>
+                <div class="favorites-grid">
+                    <div class="favorite-card movie-card">
+                        <div class="card-icon">🎬</div>
+                        <h3>Favorite Movies</h3>
+                        <div class="movie-list">
+                            <div class="movie-item">
+                                <span class="movie-emoji">👸</span>
+                                <p><strong>Tangled</strong> - Because who doesn't love a princess with a frying pan?</p>
+                            </div>
+                            <div class="movie-item">
+                                <span class="movie-emoji">🌙</span>
+                                <p><strong>Twilight</strong> - Team Edward forever! ✨</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="favorite-card color-card">
+                        <div class="card-icon">🎨</div>
+                        <h3>Favorite Color</h3>
+                        <div class="color-display">
+                            <div class="color-swatch"></div>
+                            <p><strong>Lavender</strong></p>
+                            <p class="color-description">Soft, sweet, and absolutely perfect! 💜</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="family" class="family">
+            <div class="container reveal">
+                <h2 class="section-title">Family & Love 💖</h2>
+                <div class="family-grid">
+                    <div class="family-card">
+                        <span class="family-emoji">👩</span>
+                        <h3>Monika Hodges-Headlee</h3>
+                        <p>My amazing mother and biggest supporter! 💕</p>
+                    </div>
+                    <div class="family-card special-card">
+                        <span class="family-emoji">💑</span>
+                        <h3>Raj Kushwaha</h3>
+                        <p>My wonderful boyfriend who makes every day brighter! ✨</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <div class="quote-card reveal">
+                    <p class="quote">"She's beauty, she's grace, she's got a smile that lights up any place" ✨</p>
+                </div>
+            </div>
+        </section>
+                            
+        <section id="fun-facts" class="fun-facts">
+            <div class="container reveal">
+                <h2 class="section-title">Fun Facts 🎉</h2>
+                <ul class="fun-facts-list">
+                    <li>🌸 Kaitlyn loves all things floral, especially cherry blossoms!</li>
+                    <li>🍪 She can bake a mean batch of cookies (Crumbl style!)</li>
+                    <li>📚 Avid reader of mystery novels and true crime stories.</li>
+                    <li>🎶 Her go-to karaoke song is "opalite" by Taylor Swift.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container reveal">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-subheading"></p>
+                <div class="contact-box">
+                    <ul class="contact-info">
+                        <li>Phone: <a href="tel:+14175445039">+1 417-544-5039</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Made with 💜 for the sweetest girl in the world</p>
+            <p class="footer-small">✨ Happy Early Birthday, Kaitlyn! ✨</p>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // ============ 1. PARTICLE SYSTEM ============
+            const canvas = document.getElementById('particleCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            const particles = [];
+            const particleCount = 50;
+            const hearts = ['💜', '💗', '💖', '✨', '🌸', '🦋', '⭐'];
+
+            class Particle {
+                constructor() {
+                    this.reset();
+                }
+
+                reset() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = canvas.height + 50;
+                    this.speed = Math.random() * 2 + 1;
+                    this.emoji = hearts[Math.floor(Math.random() * hearts.length)];
+                    this.size = Math.random() * 20 + 15;
+                    this.sway = Math.random() * 2 - 1;
+                    this.swaySpeed = Math.random() * 0.02 + 0.01;
+                    this.rotation = Math.random() * 360;
+                    this.rotationSpeed = Math.random() * 2 - 1;
+                }
+
+                update() {
+                    this.y -= this.speed;
+                    this.x += Math.sin(this.y * this.swaySpeed) * this.sway;
+                    this.rotation += this.rotationSpeed;
+
+                    if (this.y < -50) {
+                        this.reset();
+                    }
+                }
+
+                draw() {
+                    ctx.save();
+                    ctx.font = `${this.size}px Arial`;
+                    ctx.translate(this.x, this.y);
+                    ctx.rotate(this.rotation * Math.PI / 180);
+                    ctx.fillText(this.emoji, 0, 0);
+                    ctx.restore();
+                }
+            }
+
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+
+            function animateParticles() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(particle => {
+                    particle.update();
+                    particle.draw();
+                });
+                requestAnimationFrame(animateParticles);
+            }
+            animateParticles();
+
+            window.addEventListener('resize', () => {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            });
+
+            // ============ 2. CURSOR TRAIL ============
+            const cursorTrail = document.getElementById('cursorTrail');
+            const trails = [];
+            const trailCount = 15;
+
+            for (let i = 0; i < trailCount; i++) {
+                const trail = document.createElement('div');
+                trail.className = 'trail-dot';
+                cursorTrail.appendChild(trail);
+                trails.push({
+                    element: trail,
+                    x: 0,
+                    y: 0,
+                    currentX: 0,
+                    currentY: 0
+                });
+            }
+
+            document.addEventListener('mousemove', (e) => {
+                trails[0].x = e.clientX;
+                trails[0].y = e.clientY;
+            });
+
+            function animateTrail() {
+                trails.forEach((trail, index) => {
+                    if (index === 0) {
+                        trail.currentX += (trail.x - trail.currentX) * 0.3;
+                        trail.currentY += (trail.y - trail.currentY) * 0.3;
+                    } else {
+                        const prevTrail = trails[index - 1];
+                        trail.currentX += (prevTrail.currentX - trail.currentX) * 0.15;
+                        trail.currentY += (prevTrail.currentY - trail.currentY) * 0.15;
+                    }
+
+                    trail.element.style.left = `${trail.currentX}px`;
+                    trail.element.style.top = `${trail.currentY}px`;
+                    trail.element.style.transform = `scale(${1 - index * 0.06})`;
+                });
+                requestAnimationFrame(animateTrail);
+            }
+            animateTrail();
+
+            // ============ 3. TYPING EFFECT ============
+            const typingText = document.getElementById('typingText');
+            const texts = [
+                'Biology & Criminal Forensics Student 🔬',
+                'Future Scientist 🧪',
+                'Sweet Soul 💜',
+                'Cookie Expert 🍪',
+                'Tangled Enthusiast 👸',
+                'Twilight Fan 🌙',
+                'Raj\'s Everything ❤️'
+            ];
+            let textIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function typeEffect() {
+                const currentText = texts[textIndex];
+                
+                if (!isDeleting) {
+                    typingText.textContent = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                    
+                    if (charIndex === currentText.length) {
+                        isDeleting = true;
+                        setTimeout(typeEffect, 2000);
+                        return;
+                    }
+                } else {
+                    typingText.textContent = currentText.substring(0, charIndex - 1);
+                    charIndex--;
+                    
+                    if (charIndex === 0) {
+                        isDeleting = false;
+                        textIndex = (textIndex + 1) % texts.length;
+                        setTimeout(typeEffect, 500);
+                        return;
+                    }
+                }
+                
+                setTimeout(typeEffect, isDeleting ? 50 : 100);
+            }
+            typeEffect();
+
+            // ============ 4. BIRTHDAY COUNTDOWN ============
+            function updateCountdown() {
+                const now = new Date();
+                const birthday = new Date(now.getFullYear(), 9, 20); // October 20
+                
+                if (now > birthday) {
+                    birthday.setFullYear(birthday.getFullYear() + 1);
+                }
+                
+                const diff = birthday - now;
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                const countdownText = document.getElementById('countdownText');
+                if (days === 0 && hours === 0) {
+                    countdownText.textContent = 'HAPPY BIRTHDAY! 🎉🎂🎈';
+                    document.getElementById('birthdayNote').classList.add('birthday-pulse');
+                } else if (days === 0) {
+                    countdownText.textContent = `Birthday in ${hours}h ${minutes}m ${seconds}s! 🎉`;
+                } else if (days === 1) {
+                    countdownText.textContent = `Birthday TOMORROW! 🎉`;
+                } else {
+                    countdownText.textContent = `${days} days until birthday! 🎂`;
+                }
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // ============ 5. CONFETTI EXPLOSION ============
+            function createConfetti(x, y) {
+                const confettiCount = 50;
+                const colors = ['#b19cd9', '#9370db', '#dda0dd', '#ff69b4', '#ffb6c1'];
+                
+                for (let i = 0; i < confettiCount; i++) {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = x + 'px';
+                    confetti.style.top = y + 'px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    
+                    const angle = (Math.PI * 2 * i) / confettiCount;
+                    const velocity = Math.random() * 5 + 5;
+                    const vx = Math.cos(angle) * velocity;
+                    const vy = Math.sin(angle) * velocity - 5;
+                    
+                    confetti.style.setProperty('--vx', vx + 'px');
+                    confetti.style.setProperty('--vy', vy + 'px');
+                    
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 2000);
+                }
+            }
+
+            // ============ 6. MAGIC BUTTON ============
+            const magicBtn = document.getElementById('magicBtn');
+            magicBtn.addEventListener('click', function(e) {
+                const rect = magicBtn.getBoundingClientRect();
+                const x = rect.left + rect.width / 2;
+                const y = rect.top + rect.height / 2;
+                
+                createConfetti(x, y);
+                
+                // Create floating messages
+                const messages = [
+                    'You\'re Amazing! 💜',
+                    'So Beautiful! ✨',
+                    'Love You! 💖',
+                    'You\'re Special! 🌟',
+                    'Gorgeous! 🦋'
+                ];
+                
+                const message = document.createElement('div');
+                message.className = 'floating-message';
+                message.textContent = messages[Math.floor(Math.random() * messages.length)];
+                message.style.left = x + 'px';
+                message.style.top = y + 'px';
+                document.body.appendChild(message);
+                
+                setTimeout(() => message.remove(), 3000);
+                
+                // Shake effect
+                magicBtn.classList.add('shake');
+                setTimeout(() => magicBtn.classList.remove('shake'), 500);
+            });
+
+            // ============ 7. SCROLL REVEAL ANIMATION ============
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => {
+                revealObserver.observe(el);
+            });
+
+            // ============ 8. SPARKLE ANIMATION ============
+            const sparkles = document.querySelectorAll('.sparkle');
+            sparkles.forEach((sparkle, index) => {
+                setInterval(() => {
+                    sparkle.style.transform = `translate(${Math.sin(Date.now() / 1000 + index) * 20}px, ${Math.cos(Date.now() / 1000 + index) * 20}px)`;
+                }, 50);
+            });
+
+            // ============ 9. RAINBOW NAME EFFECT ============
+            const nameHeading = document.getElementById('nameHeading');
+            let hue = 0;
+            
+            setInterval(() => {
+                hue = (hue + 1) % 360;
+                nameHeading.style.filter = `hue-rotate(${hue}deg)`;
+            }, 50);
+
+            // ============ 10. INTERACTIVE CARDS ============
+            const cards = document.querySelectorAll('.info-card, .favorite-card, .family-card, .timeline-content');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function(e) {
+                    this.style.transform = 'translateY(-15px) scale(1.05)';
+                });
+                
+                card.addEventListener('mouseleave', function(e) {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+                
+                card.addEventListener('mousemove', function(e) {
+                    const rect = this.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    
+                    const rotateX = (y - centerY) / 10;
+                    const rotateY = (centerX - x) / 10;
+                    
+                    this.style.transform = `translateY(-15px) scale(1.05) perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                });
+            });
+
+            // ============ 11. PARALLAX SCROLL ============
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const parallaxElements = document.querySelectorAll('.hero-inner');
+                
+                parallaxElements.forEach(el => {
+                    const speed = 0.5;
+                    el.style.transform = `translateY(${scrolled * speed}px)`;
+                });
+            });
+
+            // ============ 12. SMOOTH SCROLL ============
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        
+                        // Add sparkle effect on nav click
+                        const rect = target.getBoundingClientRect();
+                        createConfetti(rect.left + rect.width / 2, rect.top + 100);
+                    }
+                });
+            });
+
+            // ============ 13. EMOJI RAIN ON SCROLL ============
+            let lastScrollTop = 0;
+            window.addEventListener('scroll', () => {
+                const st = window.pageYOffset;
+                if (st > lastScrollTop && Math.random() > 0.95) {
+                    const emoji = document.createElement('div');
+                    emoji.className = 'scroll-emoji';
+                    emoji.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                    emoji.style.left = Math.random() * 100 + '%';
+                    emoji.style.top = st + 'px';
+                    document.body.appendChild(emoji);
+                    
+                    setTimeout(() => emoji.remove(), 3000);
+                }
+                lastScrollTop = st;
+            });
+
+            // ============ 14. PROFILE PIC EFFECTS ============
+            const profilePic = document.querySelector('.hero-profile-pic');
+            profilePic.addEventListener('click', function() {
+                this.classList.add('spin');
+                createConfetti(
+                    this.getBoundingClientRect().left + this.offsetWidth / 2,
+                    this.getBoundingClientRect().top + this.offsetHeight / 2
+                );
+                setTimeout(() => this.classList.remove('spin'), 1000);
+            });
+
+            // ============ 15. NAV HOVER EFFECTS ============
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.2) translateY(-3px)';
+                });
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) translateY(0)';
+                });
+            });
+
+            console.log('✨ Made with love for Kaitlyn ✨');
+        });
+    </script>
+</body>
+</html>
